@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Syllabus Mastery: The Nervous System</title>
+    <style>
+        :root { --primary: #2c3e50; --hook: #fdf2f2; --teach: #e3f2fd; --test: #fff9c4; --success: #27ae60; }
+        body { font-family: 'Comic Sans MS', 'Arial', sans-serif; background: #f0f4f7; color: #34495e; padding: 20px; line-height: 1.6; }
+        .module { background: white; border-radius: 15px; padding: 30px; margin: 20px auto; max-width: 850px; box-shadow: 0 8px 20px rgba(0,0,0,0.1); border-top: 10px solid var(--primary); }
+        .hook-zone { background: var(--hook); border-left: 6px solid #e74c3c; padding: 15px; border-radius: 5px; margin-bottom: 15px; }
+        .teach-zone { background: var(--teach); padding: 20px; border-radius: 10px; border: 2px solid #2196f3; margin-bottom: 15px; }
+        .test-zone { background: var(--test); padding: 20px; border-radius: 10px; border: 2px dashed #f1c40f; }
+        .key-phrase { color: #d35400; font-weight: bold; }
+        .btn { background: var(--primary); color: white; border: none; padding: 12px 20px; border-radius: 5px; cursor: pointer; font-weight: bold; margin-top: 10px; }
+        .btn:hover { transform: scale(1.02); }
+        .feedback { margin-top: 10px; font-weight: bold; display: none; }
+    </style>
+</head>
+<body>
+
+    <h1 style="text-align:center;">🧠 The Nervous System Journey</h1>
+
+    <!-- SUB-MODULE 1: NEURON -->
+    <div class="module">
+        <h2>1. The Building Block (Neuron)</h2>
+        <div class="hook-zone">
+            👶 <b>8-Year-Old Hook:</b> Imagine you have tiny electrical wires in your body. They have a head to think, arms to catch signals, and a long tail to pass them on!
+        </div>
+        <div class="teach-zone">
+            <h3>📖 Teach Zone: Structural Unit</h3>
+            <p>The <span class="key-phrase">neuron</span> is the structural and functional unit of the nervous system [2, 6].</p>
+            <ul>
+                <li><b>Cyton:</b> The cell body containing the nucleus.</li>
+                <li><b>Dendrites:</b> Catch signals (<span class="key-phrase">cytoplasmic extensions</span>) [2].</li>
+                <li><b>Axon:</b> Carries impulses <span class="key-phrase">away from the cyton</span> [2, 7].</li>
+                <li><b>Myelin Sheath:</b> Insulates the axon to <span class="key-phrase">improve conductivity</span> [8, 9].</li>
+            </ul>
+        </div>
+        <div class="test-zone">
+            <h3>🎮 Test Zone: Structure Check</h3>
+            <p>What is the purpose of the myelin sheath on the axon?</p>
+            <button class="btn" onclick="check(1, 'Improve Conductivity')">Improve Conductivity</button>
+            <button class="btn" onclick="check(1, 'Protect Heart')">Protect Heart</button>
+            <div id="f1" class="feedback"></div>
+        </div>
+    </div>
+
+    <!-- SUB-MODULE 2: SYNAPSE -->
+    <div class="module">
+        <h2>2. The Secret Gap (Synapse)</h2>
+        <div class="hook-zone">
+            👶 <b>8-Year-Old Hook:</b> Neurons never actually touch! They leave a tiny space and spray a "chemical mist" to talk to their neighbors.
+        </div>
+        <div class="teach-zone">
+            <h3>📖 Teach Zone: Jumping the Gap</h3>
+            <p>A <span class="key-phrase">Synapse</span> is the small junction for communication [10].</p>
+            <p><b>Scientific Reason:</b> Receptors are only on dendrites to ensure the <span class="key-phrase">unidirectional flow</span> of impulses [10, 11].</p>
+            <p>The "mist" is a chemical called a <span class="key-phrase">Neurotransmitter</span> [12, 13].</p>
+        </div>
+        <div class="test-zone">
+            <h3>🎮 Test Zone: Logic Check</h3>
+            <p>Why do we need neurotransmitters at the synapse?</p>
+            <button class="btn" onclick="check(2, 'One-Way Flow')">To ensure one-way flow</button>
+            <button class="btn" onclick="check(2, 'Cooling')">To cool the brain</button>
+            <div id="f2" class="feedback"></div>
+        </div>
+    </div>
+
+    <!-- SUB-MODULE 3: THE BRAIN -->
+    <div class="module">
+        <h2>3. The Control Center (Brain)</h2>
+        <div class="hook-zone">
+            👶 <b>8-Year-Old Hook:</b> Your brain has a "Thinker" (Cerebrum), an "Acrobat" for balance (Cerebellum), and an "Auto-Pilot" for breathing (Medulla).
+        </div>
+        <div class="teach-zone">
+            <h3>📖 Teach Zone: Brain Divisions</h3>
+            <ul>
+                <li><b>Cerebrum:</b> Largest part; seat of <span class="key-phrase">intelligence and will power</span> [6, 14].</li>
+                <li><b>Cerebellum:</b> Coordinates <span class="key-phrase">muscular activity and balance</span> [3, 6].</li>
+                <li><b>Medulla Oblongata:</b> Controls heartbeat and <span class="key-phrase">internal organs</span> [4, 14].</li>
+                <li><b>Brain Stem:</b> Consists of the <span class="key-phrase">medulla, pons, and midbrain</span> [5, 15].</li>
+            </ul>
+        </div>
+        <div class="test-zone">
+            <h3>🎮 Test Zone: Function Match</h3>
+            <p>Complete the pair: Memory : Cerebrum :: Breathing : _________</p>
+            <input type="text" id="q3-input">
+            <button class="btn" onclick="check(3, 'medulla')">Submit</button>
+            <div id="f3" class="feedback"></div>
+        </div>
+    </div>
+
+    <!-- SUB-MODULE 4: REFLEXES -->
+    <div class="module">
+        <h2>4. The Fast Shortcut (Reflexes)</h2>
+        <div class="hook-zone">
+            👶 <b>8-Year-Old Hook:</b> If you touch a hot stove, your spinal cord moves your hand before your brain even knows!
+        </div>
+        <div class="teach-zone">
+            <h3>📖 Teach Zone: The Reflex Arc</h3>
+            <p>A <span class="key-phrase">Reflex Action</span> is an automatic response [12, 16].</p>
+            <p><b>Reflex Arc Path:</b> Stimulus → Receptor → Sensory Nerve → Spinal Cord → Motor Nerve → Effector [15, 16].</p>
+            <ul>
+                <li><b>Natural (Inborn):</b> Blinking, Sneezing, Peristalsis [17, 18].</li>
+                <li><b>Conditioned (Acquired):</b> Typing, Riding a bike, Salivation at the sight of food [17, 18].</li>
+            </ul>
+        </div>
+        <div class="test-zone">
+            <h3>🎮 Test Zone: Exam Prep</h3>
+            <p>1. How many pairs of Spinal Nerves are there?</p>
+            <input type="number" id="q4-1">
+            <p>2. Is "Blinking" a Natural or Conditioned reflex?</p>
+            <button class="btn" onclick="check(4, 'Natural')">Natural</button>
+            <div id="f4" class="feedback"></div>
+        </div>
+    </div>
+
+    <script>
+        function check(step, correct) {
+            const f = document.getElementById('f' + step);
+            f.style.display = "block";
+            let userVal = "";
+            if(step === 3) userVal = document.getElementById('q3-input').value.toLowerCase();
+            if(step === 4) userVal = document.getElementById('q4-1').value;
+
+            if(event.target.innerText === correct || userVal.includes('medulla') || userVal === '31') {
+                f.innerHTML = "✅ Correct! Great job!"; f.style.color = "green";
+            } else {
+                f.innerHTML = "❌ Not quite. Review the Teach Zone above!"; f.style.color = "red";
+            }
+        }
+    </script>
+</body>
+</html>
